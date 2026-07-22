@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ APP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main-container">
+      <!-- --------------------- start screen of the app-------------------- -->
+      <div id="start-screen">
+        <h2>QUIZ</h2>
+        <p id="description">check your IQ</p>
+        <button id="start">START QUIZ</button>
+        <button id="score-history">SCORE HISTORY</button>
+      </div>
+
+      <!-- --------------------- quiz screen of the app-------------------- -->
+
+      <div id="quiz-screen" hidden>
+        <div id="toprow">
+          <p id="question">
+            Question : <span id="question-count"> 0 </span> /10
+          </p>
+          <p id="current-score"><span id="score">0</span>/10</p>
+        </div>
+        <div id="question-container">
+          Question
+          <p id="question-text"></p>
+          <form action="">
+            <div id="option"></div>
+
+            <button id="next-btn" type="button">Next</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- --------------------- result screen of the app-------------------- -->
+
+      <div id="result-screen" hidden>
+        <h1>QUIZ completed 🎉</h1>
+        <p id="score-container">
+          FINAL SCORE : <span id="final-score">1</span>/10
+        </p>
+        <button id="play-again">Play again</button>
+        <button id="home">GO to home</button>
+      </div>
+
+      <!-- --------------------- history screen of the app-------------------- -->
+
+      <div id="history-screen" hidden>
+        <h1>History of Privous Quiz</h1>
+        <ol id="history"></ol>
+        <button id="clear-all">Clear all</button>
+        <button id="home-from-history">GO to home</button>
+      </div>
+    </div>
+
+    <script src="JS.js"></script>
+  </body>
+</html>

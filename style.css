@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#main-container {
+  max-height: 90%;
+  max-width: 90%;
+  border-radius: 7px;
+  padding: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: burlywood;
+}
+
+[hidden] {
+  display: none !important;
+}
+/* -----------------style for start screen---------------------- */
+
+#start-screen {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  justify-content: space-evenly;
+}
+h2 {
+  font-size: 5rem;
+  align-self: center;
+}
+
+#description {
+  font-size: 3rem;
+  align-self: center;
+  margin-bottom: 1rem;
+}
+
+#start-screen button {
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: beige;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.5s;
+}
+
+#start-screen button:hover {
+  background-color: gray;
+}
+
+/* -----------------style for quiz screen---------------------- */
+
+#toprow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#question,
+#current-score,
+#timer-container {
+  margin: 1rem;
+  padding: 1rem;
+  font-size: 2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#question-text {
+  font-size: 3rem;
+  font-family: cursive;
+}
+
+#option {
+  display: flex;
+  flex-direction: column;
+  font-size: 3rem;
+  margin-top: 2rem;
+  list-style: none;
+}
+input[type="radio"] {
+  accent-color: gray;
+  margin: 1rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+input {
+  margin-right: 1rem;
+}
+#option li {
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+
+form #next-btn {
+  width: 5rem;
+  border: none;
+  height: 2rem;
+  font-size: 1rem;
+  background-color: beige;
+  padding-right: 0;
+  align-self: flex-end;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+/* -----------------style for result screen---------------------- */
+
+#result-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+#score-container {
+  align-self: center;
+  font-size: 2rem;
+  margin: 1rem;
+}
+
+#result-screen button {
+  align-self: center;
+  height: 3rem;
+  margin: 0.75rem;
+  font-size: 1rem;
+  width: 50%;
+  border-radius: 7px;
+  background-color: beige;
+  border: none;
+}
+
+/* -----------------style for History screen---------------------- */
+
+#history-screen {
+  display: flex;
+  flex-direction: column;
+}
+
+#history-screen h1 {
+  font-family: cursive;
+}
+
+#history {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 2rem;
+  margin: 1rem;
+}
+
+#history-screen button {
+  display: flex;
+  align-items: center;
+  height: 3rem;
+  font-size: 2rem;
+  margin: 1rem;
+  background-color: beige;
+  border: none;
+  border-radius: 7px;
+  padding: 1rem;
+  align-self: center;
+  cursor: pointer;
+}
